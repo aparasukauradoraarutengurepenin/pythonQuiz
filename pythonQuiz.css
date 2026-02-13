@@ -1,0 +1,116 @@
+body {
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    background-color: #f0f2f5;
+}
+.quiz-container {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    width: 400px;
+    margin-top: 50px;
+}
+button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    cursor: pointer;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background: #fff;
+}
+button:hover { background: #e9ecef; }
+.hidden { display: none; }
+#judgement { font-weight: bold; }
+.correct { color: green; }
+.wrong { color: red; }
+body {
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    background-color: #f0f2f5;
+}
+.quiz-container {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    width: 400px;
+    margin-top: 50px;
+}
+button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    cursor: pointer;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background: #fff;
+}
+button:hover { background: #e9ecef; }
+.hidden { display: none; }
+#judgement { font-weight: bold; }
+.correct { color: green; }
+.wrong { color: red; }
+body {
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    background-color: #f0f2f5;
+}
+.quiz-container {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    width: 400px;
+    margin-top: 50px;
+}
+button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    cursor: pointer;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background: #fff;
+}
+button:hover { background: #e9ecef; }
+.hidden { display: none; }
+#judgement { font-weight: bold; }
+.correct { color: green; }
+.wrong { color: red; }
+body {
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    background-color: #f0f2f5;
+}
+.quiz-container {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    width: 400px;
+    margin-top: 50px;
+}
+button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    cursor: pointer;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background: #fff;
+}
+button:hover { background: #e9ecef; }
+.hidden { display: none; }
+#judgement { font-weight: bold; }
+.correct { color: green; }
+.wrong { color: red; }
